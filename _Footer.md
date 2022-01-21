@@ -1,0 +1,1 @@
+### No footer is needed. Copyright can be seen on the top right of the page
